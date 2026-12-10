@@ -1,0 +1,28 @@
+{
+  "keys": [
+    {
+      "key_id": "hr_key",
+      "team": "hr",
+      "key_hash": "672bc51b9a53cba9b476111f97279b97b44f6429bcf90c99b846a63f7e02f863",
+      "revoked": false
+    },
+    {
+      "key_id": "finance_key",
+      "team": "finance",
+      "key_hash": "23c08eb9dd2578e16205ec9d2fac26365e40314264a1821dcbaaa715bd859acc",
+      "revoked": false
+    },
+    {
+      "key_id": "general_key",
+      "team": "general",
+      "key_hash": "8af8cdbc4cf7455391a89a09e3c33fa242104d38e9a64b3ad335095a06cc4757",
+      "revoked": false
+    },
+    {
+      "key_id": "revoked_key",
+      "team": "finance",
+      "key_hash": "9b57694b051512eab037a92b5d1645bf1941a5294ec1d3ee77ad65c3b7745e51",
+      "revoked": true
+    }
+  ]
+}

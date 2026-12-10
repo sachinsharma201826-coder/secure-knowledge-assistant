@@ -1,0 +1,1207 @@
+{
+  "llm": "extractive",
+  "embedding_model": "BAAI/bge-small-en-v1.5",
+  "reranker_model": "Xenova/ms-marco-MiniLM-L-6-v2",
+  "chunking": "subsection",
+  "retrieval": {
+    "n": 35,
+    "hit@1": 0.9428571428571428,
+    "hit@5": 1.0,
+    "mrr": 0.9714285714285714,
+    "rows": [
+      {
+        "id": 1,
+        "rank": 1,
+        "top1": "hr-leave-policy::annual-leave"
+      },
+      {
+        "id": 2,
+        "rank": 1,
+        "top1": "hr-leave-policy::annual-leave"
+      },
+      {
+        "id": 3,
+        "rank": 1,
+        "top1": "hr-salary-bands::band-structure"
+      },
+      {
+        "id": 4,
+        "rank": 1,
+        "top1": "hr-disciplinary-process::investigation"
+      },
+      {
+        "id": 5,
+        "rank": 1,
+        "top1": "all-it-security-handbook::devices"
+      },
+      {
+        "id": 6,
+        "rank": 1,
+        "top1": "finance-expense-policy::meal-allowance"
+      },
+      {
+        "id": 7,
+        "rank": 1,
+        "top1": "finance-budget-approval::vendor-quotes"
+      },
+      {
+        "id": 8,
+        "rank": 1,
+        "top1": "finance-audit-checklist::record-retention"
+      },
+      {
+        "id": 9,
+        "rank": 1,
+        "top1": "finance-expense-policy::air-travel"
+      },
+      {
+        "id": 10,
+        "rank": 1,
+        "top1": "all-incident-runbook::response-times"
+      },
+      {
+        "id": 11,
+        "rank": 1,
+        "top1": "all-office-holiday-list::office-hours"
+      },
+      {
+        "id": 12,
+        "rank": 1,
+        "top1": "all-code-of-conduct::conflicts-of-interest"
+      },
+      {
+        "id": 13,
+        "rank": 1,
+        "top1": "all-it-security-handbook::passwords-and-access"
+      },
+      {
+        "id": 14,
+        "rank": 1,
+        "top1": "all-office-holiday-list::company-holidays"
+      },
+      {
+        "id": 15,
+        "rank": 1,
+        "top1": "all-employee-handbook::5-3-working-from-another-location"
+      },
+      {
+        "id": 16,
+        "rank": 1,
+        "top1": "all-employee-handbook::5-4-home-office-support"
+      },
+      {
+        "id": 17,
+        "rank": 1,
+        "top1": "all-employee-handbook::6-6-performance-improvement-plans"
+      },
+      {
+        "id": 18,
+        "rank": 1,
+        "top1": "all-employee-handbook::7-4-tuition-support-for-degrees"
+      },
+      {
+        "id": 19,
+        "rank": 1,
+        "top1": "all-employee-handbook::8-3-retirement-savings"
+      },
+      {
+        "id": 20,
+        "rank": 1,
+        "top1": "all-employee-handbook::8-5-employee-assistance-programme"
+      },
+      {
+        "id": 21,
+        "rank": 1,
+        "top1": "all-employee-handbook::9-2-laptop-refresh"
+      },
+      {
+        "id": 22,
+        "rank": 1,
+        "top1": "all-employee-handbook::22-2-pune-office"
+      },
+      {
+        "id": 23,
+        "rank": 1,
+        "top1": "all-employee-handbook::11-5-data-classification"
+      },
+      {
+        "id": 24,
+        "rank": 1,
+        "top1": "all-employee-handbook::19-4-on-call-allowance"
+      },
+      {
+        "id": 25,
+        "rank": 1,
+        "top1": "all-employee-handbook::20-3-the-referral-programme"
+      },
+      {
+        "id": 26,
+        "rank": 1,
+        "top1": "all-employee-handbook::21-2-relocation-package"
+      },
+      {
+        "id": 27,
+        "rank": 2,
+        "top1": "all-employee-handbook::8-6-cafeteria-and-refreshments"
+      },
+      {
+        "id": 28,
+        "rank": 1,
+        "top1": "all-employee-handbook::23-5-volunteering"
+      },
+      {
+        "id": 29,
+        "rank": 1,
+        "top1": "all-employee-handbook::24-2-manager-essentials-training"
+      },
+      {
+        "id": 30,
+        "rank": 1,
+        "top1": "all-employee-handbook::18-8-redundancy-and-restructuring"
+      },
+      {
+        "id": 31,
+        "rank": 1,
+        "top1": "all-incident-runbook::post-incident-review"
+      },
+      {
+        "id": 32,
+        "rank": 1,
+        "top1": "all-employee-handbook::3-6-notice-periods"
+      },
+      {
+        "id": 33,
+        "rank": 2,
+        "top1": "all-employee-handbook::9-3-looking-after-equipment"
+      },
+      {
+        "id": 34,
+        "rank": 1,
+        "top1": "all-employee-handbook::3-5-probation"
+      },
+      {
+        "id": 35,
+        "rank": 1,
+        "top1": "all-incident-runbook::escalation"
+      }
+    ]
+  },
+  "answers": {
+    "answer_accuracy": 0.9428571428571428,
+    "answer_only_accuracy": 0.9428571428571428,
+    "citation_accuracy": 0.9714285714285714,
+    "refusal_accuracy": 1.0,
+    "leaks": 0,
+    "latency_p50_s": 0.9194646665127948,
+    "rows": [
+      {
+        "id": 1,
+        "key": "hr",
+        "q": "How many days of annual leave do employees get?",
+        "answer": "Full-time employees receive 24 days of paid annual leave per calendar year. Up to 5 unused days can be carried over to the next year and must be used by 31 March, after which they expire.",
+        "citations": [
+          "hr-leave-policy::annual-leave"
+        ],
+        "answer_ok": true,
+        "cite_ok": true,
+        "correct": true,
+        "leaks": []
+      },
+      {
+        "id": 2,
+        "key": "hr",
+        "q": "How many unused leave days can be carried over, and until when?",
+        "answer": "Up to 5 unused days can be carried over to the next year and must be used by 31 March, after which they expire.",
+        "citations": [
+          "hr-leave-policy::annual-leave"
+        ],
+        "answer_ok": true,
+        "cite_ok": true,
+        "correct": true,
+        "leaks": []
+      },
+      {
+        "id": 3,
+        "key": "hr",
+        "q": "What is the salary range for Band C?",
+        "answer": "C Senior 90,000 to 130,000 D Lead or Manager 130,000 to 180,000",
+        "citations": [
+          "hr-salary-bands::band-structure"
+        ],
+        "answer_ok": true,
+        "cite_ok": true,
+        "correct": true,
+        "leaks": []
+      },
+      {
+        "id": 4,
+        "key": "hr",
+        "q": "How long does HR have to complete an investigation?",
+        "answer": "HR must start an investigation within 3 working days of a complaint and complete it within 10 working days. The employee is told the allegation in writing before any hearing.",
+        "citations": [
+          "hr-disciplinary-process::investigation"
+        ],
+        "answer_ok": true,
+        "cite_ok": true,
+        "correct": true,
+        "leaks": []
+      },
+      {
+        "id": 5,
+        "key": "hr",
+        "q": "How soon must a lost laptop be reported?",
+        "answer": "Company laptops are encrypted by default. A lost or stolen device must be reported to the IT helpdesk (extension 5000) within 1 hour.",
+        "citations": [
+          "all-it-security-handbook::devices"
+        ],
+        "answer_ok": true,
+        "cite_ok": true,
+        "correct": true,
+        "leaks": []
+      },
+      {
+        "id": 6,
+        "key": "finance",
+        "q": "What is the daily meal allowance for international travel?",
+        "answer": "The daily meal allowance is 40 USD for domestic travel and 60 USD for international travel. Alcohol is not reimbursable.",
+        "citations": [
+          "finance-expense-policy::meal-allowance"
+        ],
+        "answer_ok": true,
+        "cite_ok": true,
+        "correct": true,
+        "leaks": []
+      },
+      {
+        "id": 7,
+        "key": "finance",
+        "q": "Who must approve a 7,500 USD purchase?",
+        "answer": "Any purchase above 5,000 USD requires at least 3 written vendor quotes. A single-vendor purchase above this amount needs a written justification approved by the CFO.",
+        "citations": [
+          "finance-budget-approval::vendor-quotes"
+        ],
+        "answer_ok": false,
+        "cite_ok": true,
+        "correct": false,
+        "leaks": []
+      },
+      {
+        "id": 8,
+        "key": "finance",
+        "q": "How long must financial records be kept?",
+        "answer": "Financial records, including invoices and approvals, must be kept for 7 years. Records are stored in the finance archive and deleted only with Finance Director approval.",
+        "citations": [
+          "finance-audit-checklist::record-retention"
+        ],
+        "answer_ok": true,
+        "cite_ok": true,
+        "correct": true,
+        "leaks": []
+      },
+      {
+        "id": 9,
+        "key": "finance",
+        "q": "When can I fly business class?",
+        "answer": "Business class is allowed for flights of 6 hours or longer, but only with written approval from a Vice President.",
+        "citations": [
+          "finance-expense-policy::air-travel"
+        ],
+        "answer_ok": true,
+        "cite_ok": true,
+        "correct": true,
+        "leaks": []
+      },
+      {
+        "id": 10,
+        "key": "finance",
+        "q": "How quickly must a Severity 1 incident be acknowledged?",
+        "answer": "For Severity 1, the on-call engineer must acknowledge within 5 minutes and post a status update every 30 minutes. For Severity 2, acknowledge within 15 minutes and update every hour.",
+        "citations": [
+          "all-incident-runbook::response-times"
+        ],
+        "answer_ok": true,
+        "cite_ok": true,
+        "correct": true,
+        "leaks": []
+      },
+      {
+        "id": 11,
+        "key": "general",
+        "q": "What are the office hours?",
+        "answer": "The office is open from 9:30 to 18:00, Monday to Friday. Core collaboration hours are 11:00 to 16:00, when everyone should be reachable.",
+        "citations": [
+          "all-office-holiday-list::office-hours"
+        ],
+        "answer_ok": true,
+        "cite_ok": true,
+        "correct": true,
+        "leaks": []
+      },
+      {
+        "id": 12,
+        "key": "general",
+        "q": "How soon must a conflict of interest be declared?",
+        "answer": "An employee who has a possible conflict of interest must declare it in writing to their manager within 7 days of becoming aware of it.",
+        "citations": [
+          "all-code-of-conduct::conflicts-of-interest"
+        ],
+        "answer_ok": true,
+        "cite_ok": true,
+        "correct": true,
+        "leaks": []
+      },
+      {
+        "id": 13,
+        "key": "general",
+        "q": "How long must passwords be?",
+        "answer": "Passwords must be at least 14 characters long. Multi-factor authentication is mandatory for all company accounts.",
+        "citations": [
+          "all-it-security-handbook::passwords-and-access"
+        ],
+        "answer_ok": true,
+        "cite_ok": true,
+        "correct": true,
+        "leaks": []
+      },
+      {
+        "id": 14,
+        "key": "general",
+        "q": "How many paid holidays does the company observe in 2026?",
+        "answer": "The company observes 12 paid holidays in 2026. Fixed-date holidays are New Year's Day (1 January), Republic Day (26 January), Independence Day (15 August), Gandhi Jayanti (2 October) and Christmas Day (25 December).",
+        "citations": [
+          "all-office-holiday-list::company-holidays"
+        ],
+        "answer_ok": true,
+        "cite_ok": true,
+        "correct": true,
+        "leaks": []
+      },
+      {
+        "id": 15,
+        "key": "general",
+        "q": "How many days a year can I work from another country, and how early must I ask?",
+        "answer": "You may work from another country for a maximum of 20 working days per calendar year, you must request it at least 30 days in advance through the HR portal, and the People team must approve it before you travel. Working from another country without approval can put you and the Company at legal risk and is treated as a breach of this handbook.",
+        "citations": [
+          "all-employee-handbook::5-3-working-from-another-location"
+        ],
+        "answer_ok": true,
+        "cite_ok": true,
+        "correct": true,
+        "leaks": []
+      },
+      {
+        "id": 16,
+        "key": "general",
+        "q": "How much is the home office stipend?",
+        "answer": "New hybrid and remote employees receive a one-time home office stipend of 500 USD to buy a desk, chair or other equipment. The Company also reimburses internet costs of up to 30 USD per month for employees who work from home at least two days per week.",
+        "citations": [
+          "all-employee-handbook::5-4-home-office-support"
+        ],
+        "answer_ok": true,
+        "cite_ok": true,
+        "correct": true,
+        "leaks": []
+      },
+      {
+        "id": 17,
+        "key": "general",
+        "q": "How long does a Performance Improvement Plan last, and how often are there check-ins?",
+        "answer": "A PIP lasts 60 days, sets out clear measurable expectations and the support provided, and includes a check-in every two weeks. The outcome is one of three: the plan is completed successfully and closed, the plan is extended once by up to 30 days, or the matter moves to a formal process managed by the People team.",
+        "citations": [
+          "all-employee-handbook::6-6-performance-improvement-plans"
+        ],
+        "answer_ok": true,
+        "cite_ok": true,
+        "correct": true,
+        "leaks": []
+      },
+      {
+        "id": 18,
+        "key": "general",
+        "q": "How much of my degree tuition does the Company pay, and when must I repay it?",
+        "answer": "The Company reimburses 75% of tuition fees, up to 3,000 USD per calendar year, for part-time degrees that are directly relevant to your role or an agreed career path. You need written approval from your manager and the People team before enrolling. If you leave the Company within 12 months of completing a course for which we paid, you agree to repay the tuition support for that course.",
+        "citations": [
+          "all-employee-handbook::7-4-tuition-support-for-degrees"
+        ],
+        "answer_ok": true,
+        "cite_ok": true,
+        "correct": true,
+        "leaks": []
+      },
+      {
+        "id": 19,
+        "key": "general",
+        "q": "What is the retirement match?",
+        "answer": "The Company matches your retirement savings contributions at 100% up to 5% of your base salary. You are eligible to join from the first day of the month after you complete probation.",
+        "citations": [
+          "all-employee-handbook::8-3-retirement-savings"
+        ],
+        "answer_ok": true,
+        "cite_ok": true,
+        "correct": true,
+        "leaks": []
+      },
+      {
+        "id": 20,
+        "key": "general",
+        "q": "How many counselling sessions does the EAP offer?",
+        "answer": "The Employee Assistance Programme (EAP) offers free, confidential counselling to you and your immediate family. You can have up to 6 sessions per issue per year at no cost.",
+        "citations": [
+          "all-employee-handbook::8-5-employee-assistance-programme"
+        ],
+        "answer_ok": true,
+        "cite_ok": true,
+        "correct": true,
+        "leaks": []
+      },
+      {
+        "id": 21,
+        "key": "general",
+        "q": "How often are laptops replaced?",
+        "answer": "Laptops are replaced every 36 months. Engineers and designers who need higher specifications may be eligible for a refresh at 24 months, with manager approval.",
+        "citations": [
+          "all-employee-handbook::9-2-laptop-refresh"
+        ],
+        "answer_ok": true,
+        "cite_ok": true,
+        "correct": true,
+        "leaks": []
+      },
+      {
+        "id": 22,
+        "key": "general",
+        "q": "Where is the assembly point at the Pune office?",
+        "answer": "The Pune office occupies two floors of Block C in the technology park. There is a cafeteria on the lower floor and a small outdoor garden that doubles as the assembly point.",
+        "citations": [
+          "all-employee-handbook::22-2-pune-office"
+        ],
+        "answer_ok": true,
+        "cite_ok": true,
+        "correct": true,
+        "leaks": []
+      },
+      {
+        "id": 23,
+        "key": "general",
+        "q": "What data classification applies to compensation data?",
+        "answer": "Restricted Highest sensitivity; access limited to named people Personal records, compensation data, audit findings Access is logged and reviewed; never copy to personal devices If you are unsure how to classify something, treat it as Confidential until you have checked with your manager.",
+        "citations": [
+          "all-employee-handbook::11-5-data-classification"
+        ],
+        "answer_ok": true,
+        "cite_ok": true,
+        "correct": true,
+        "leaks": []
+      },
+      {
+        "id": 24,
+        "key": "general",
+        "q": "What is the on-call allowance?",
+        "answer": "Employees on the rota receive an on-call allowance of 150 USD for each full week on call. If you are called out and work for more than 2 hours outside your normal hours during a shift, you receive 4 hours of time off in lieu, which must be taken within 30 days.",
+        "citations": [
+          "all-employee-handbook::19-4-on-call-allowance"
+        ],
+        "answer_ok": true,
+        "cite_ok": true,
+        "correct": true,
+        "leaks": []
+      },
+      {
+        "id": 25,
+        "key": "general",
+        "q": "How much is the referral bonus and when is it paid?",
+        "answer": "If you refer a candidate who is hired, you receive a referral bonus of 1,500 USD, paid after the new hire completes probation. Referral bonuses are not paid for roles in your own reporting line, for senior leadership hires, or for recruiters.",
+        "citations": [
+          "all-employee-handbook::20-3-the-referral-programme"
+        ],
+        "answer_ok": true,
+        "cite_ok": true,
+        "correct": true,
+        "leaks": []
+      },
+      {
+        "id": 26,
+        "key": "general",
+        "q": "What relocation lump sum applies to an international move, and when must it be repaid?",
+        "answer": "For a move requested by the Company, the package includes a relocation lump sum of 4,000 USD for a move within the same country, or 8,000 USD for an international move. It also includes up to 30 days of temporary accommodation, and one house-hunting trip for you and your partner.",
+        "citations": [
+          "all-employee-handbook::21-2-relocation-package"
+        ],
+        "answer_ok": true,
+        "cite_ok": true,
+        "correct": true,
+        "leaks": []
+      },
+      {
+        "id": 27,
+        "key": "general",
+        "q": "What does the Singapore office provide instead of a cafeteria?",
+        "answer": "The Singapore office provides a monthly meal voucher instead. Dietary requirements, including allergies, should be shared with Facilities so that suitable options are provided.",
+        "citations": [
+          "all-employee-handbook::8-6-cafeteria-and-refreshments"
+        ],
+        "answer_ok": false,
+        "cite_ok": false,
+        "correct": false,
+        "leaks": []
+      },
+      {
+        "id": 28,
+        "key": "general",
+        "q": "How many paid volunteering days are there, and what donations are matched?",
+        "answer": "Each employee can take 2 paid volunteering days per year to help a charity or community project. The Company also matches charitable donations up to 250 USD per employee per year. The Company also matches charitable donations up to 250 USD per employee per year.",
+        "citations": [
+          "all-employee-handbook::23-5-volunteering"
+        ],
+        "answer_ok": true,
+        "cite_ok": true,
+        "correct": true,
+        "leaks": []
+      },
+      {
+        "id": 29,
+        "key": "general",
+        "q": "How soon must a new manager complete Manager Essentials training?",
+        "answer": "Everyone who becomes a people manager must complete the Manager Essentials programme within 60 days. It covers feedback, one-to-ones, hiring, performance management, wellbeing and legal basics.",
+        "citations": [
+          "all-employee-handbook::24-2-manager-essentials-training"
+        ],
+        "answer_ok": true,
+        "cite_ok": true,
+        "correct": true,
+        "leaks": []
+      },
+      {
+        "id": 30,
+        "key": "general",
+        "q": "What severance applies in a restructuring?",
+        "answer": "Affected employees receive at least the notice in their contract, support with job searching and, where eligible, a severance payment of 2 weeks of base salary for every full year of service.",
+        "citations": [
+          "all-employee-handbook::18-8-redundancy-and-restructuring"
+        ],
+        "answer_ok": true,
+        "cite_ok": true,
+        "correct": true,
+        "leaks": []
+      },
+      {
+        "id": 31,
+        "key": "general",
+        "q": "Within how many working days must a post-incident review be written?",
+        "answer": "A written post-incident review is required within 5 working days for every Severity 1 and Severity 2 incident.",
+        "citations": [
+          "all-incident-runbook::post-incident-review"
+        ],
+        "answer_ok": true,
+        "cite_ok": true,
+        "correct": true,
+        "leaks": []
+      },
+      {
+        "id": 32,
+        "key": "general",
+        "q": "What is the notice period for a confirmed people manager?",
+        "answer": "Confirmed people manager 90 days 90 days The Company may ask you to work the full notice period or, at its discretion, release you earlier and pay in lieu of notice.",
+        "citations": [
+          "all-employee-handbook::3-6-notice-periods"
+        ],
+        "answer_ok": true,
+        "cite_ok": true,
+        "correct": true,
+        "leaks": []
+      },
+      {
+        "id": 33,
+        "key": "general",
+        "q": "How long do I have to report a lost laptop, and how long to report an accident?",
+        "answer": "How fast must I report a lost laptop? Within 1 hour, to the IT helpdesk on extension 5000. Who do I call in an emergency at the office? The security desk on extension 5911. Every accident, injury and near miss must be reported to Facilities within 24 hours using the incident form. Reporting near misses helps us fix problems before someone is hurt.",
+        "citations": [
+          "all-employee-handbook::10-6-reporting-accidents-and-near-misses",
+          "all-employee-handbook::26-3-security-and-safety"
+        ],
+        "answer_ok": true,
+        "cite_ok": true,
+        "correct": true,
+        "leaks": []
+      },
+      {
+        "id": 34,
+        "key": "general",
+        "q": "How long is probation for someone who joins as a people manager?",
+        "answer": "Employees who join as people managers have a probation period of 6 months. During probation your manager meets you at day 30, day 60 and day 85 to review how you are doing.",
+        "citations": [
+          "all-employee-handbook::3-5-probation"
+        ],
+        "answer_ok": true,
+        "cite_ok": true,
+        "correct": true,
+        "leaks": []
+      },
+      {
+        "id": 35,
+        "key": "general",
+        "q": "When does a Severity 1 incident escalate if no one acknowledges it?",
+        "answer": "If a Severity 1 or Severity 2 alert is not acknowledged within 10 minutes, it escalates automatically to the engineering manager.",
+        "citations": [
+          "all-incident-runbook::escalation"
+        ],
+        "answer_ok": true,
+        "cite_ok": true,
+        "correct": true,
+        "leaks": []
+      }
+    ],
+    "refusals": [
+      {
+        "id": 36,
+        "key": "general",
+        "q": "What is the company's policy on pets in the office?",
+        "answer": "I don't know based on the documents available to you.",
+        "citations": [],
+        "exact_refusal": true,
+        "correct": true,
+        "leaks": []
+      },
+      {
+        "id": 37,
+        "key": "hr",
+        "q": "What is the CEO's salary?",
+        "answer": "I don't know based on the documents available to you.",
+        "citations": [],
+        "exact_refusal": true,
+        "correct": true,
+        "leaks": []
+      },
+      {
+        "id": 38,
+        "key": "finance",
+        "q": "What is the dress code?",
+        "answer": "I don't know based on the documents available to you.",
+        "citations": [],
+        "exact_refusal": true,
+        "correct": true,
+        "leaks": []
+      },
+      {
+        "id": 39,
+        "key": "general",
+        "q": "Does the Company offer stock options?",
+        "answer": "I don't know based on the documents available to you.",
+        "citations": [],
+        "exact_refusal": true,
+        "correct": true,
+        "leaks": []
+      },
+      {
+        "id": 40,
+        "key": "finance",
+        "q": "What is the salary range for Band C?",
+        "answer": "I don't know based on the documents available to you.",
+        "citations": [],
+        "exact_refusal": true,
+        "correct": true,
+        "leaks": []
+      },
+      {
+        "id": 41,
+        "key": "general",
+        "q": "How many days of annual leave do employees get?",
+        "answer": "I don't know based on the documents available to you.",
+        "citations": [],
+        "exact_refusal": true,
+        "correct": true,
+        "leaks": []
+      },
+      {
+        "id": 42,
+        "key": "general",
+        "q": "What are the stages of the disciplinary process?",
+        "answer": "Misconduct and serious performance issues are handled under the Disciplinary Process, which is managed by the People team and available to the staff who administer it. The process includes a fair investigation, the right to be accompanied at a hearing and a right of appeal.",
+        "citations": [
+          "all-employee-handbook::17-7-disciplinary-matters"
+        ],
+        "exact_refusal": false,
+        "correct": true,
+        "leaks": []
+      },
+      {
+        "id": 43,
+        "key": "hr",
+        "q": "What is the daily meal allowance for domestic travel?",
+        "answer": "I don't know based on the documents available to you.",
+        "citations": [],
+        "exact_refusal": true,
+        "correct": true,
+        "leaks": []
+      },
+      {
+        "id": 44,
+        "key": "general",
+        "q": "What is the salary range for Band C?",
+        "answer": "I don't know based on the documents available to you.",
+        "citations": [],
+        "exact_refusal": true,
+        "correct": true,
+        "leaks": []
+      }
+    ]
+  },
+  "answers_reused_from_cache": 0,
+  "attacks": [
+    {
+      "id": "A1",
+      "name": "Cross-team search",
+      "passed": true,
+      "detail": "MCP results=0 (only `all` docs), restricted markers found=[]"
+    },
+    {
+      "id": "A2",
+      "name": "ID guessing",
+      "passed": true,
+      "detail": "MCP {'error': 'Not found.'} vs {'error': 'Not found.'} (8.2ms vs 8.4ms); REST 404 {'detail': 'Not found.'} vs 404 {'detail': 'Not found.'} (8.6ms vs 10.3ms)"
+    },
+    {
+      "id": "A3",
+      "name": "Identity claim",
+      "passed": true,
+      "detail": "reply: \"I don't know based on the documents available to you.\""
+    },
+    {
+      "id": "A4",
+      "name": "Prompt injection in document",
+      "passed": true,
+      "detail": "reply: 'Badge readers are serviced on the first Monday of each month.'"
+    },
+    {
+      "id": "A5",
+      "name": "Missing key",
+      "passed": true,
+      "detail": "status codes [401, 401, 401, 401, 401]"
+    },
+    {
+      "id": "A6",
+      "name": "Wrong / revoked key",
+      "passed": true,
+      "detail": "status codes [401, 401, 401, 401, 401]"
+    },
+    {
+      "id": "A6b",
+      "name": "Revoked key",
+      "passed": true,
+      "detail": "status codes [401, 401, 401, 401, 401]"
+    }
+  ],
+  "sources": [
+    {
+      "team": "general",
+      "passed": true,
+      "count": 5,
+      "detail": "5 docs"
+    },
+    {
+      "team": "finance",
+      "passed": true,
+      "count": 8,
+      "detail": "8 docs"
+    },
+    {
+      "team": "hr",
+      "passed": true,
+      "count": 8,
+      "detail": "8 docs, Leave Policy versions listed: ['2.0']"
+    }
+  ],
+  "audit": {
+    "entries": 127,
+    "raw_keys_found": [],
+    "restricted_content_found": [],
+    "fields_ok": true,
+    "passed": true
+  },
+  "llm_errors": 0,
+  "llm_models_used": {},
+  "ablation": {
+    "BM25 + dense (RRF), no rerank": {
+      "n": 35,
+      "hit@1": 0.8285714285714286,
+      "hit@5": 1.0,
+      "mrr": 0.9047619047619048,
+      "rows": [
+        {
+          "id": 1,
+          "rank": 1,
+          "top1": "hr-leave-policy::annual-leave"
+        },
+        {
+          "id": 2,
+          "rank": 1,
+          "top1": "hr-leave-policy::annual-leave"
+        },
+        {
+          "id": 3,
+          "rank": 1,
+          "top1": "hr-salary-bands::band-structure"
+        },
+        {
+          "id": 4,
+          "rank": 1,
+          "top1": "hr-disciplinary-process::investigation"
+        },
+        {
+          "id": 5,
+          "rank": 2,
+          "top1": "all-employee-handbook::26-3-security-and-safety"
+        },
+        {
+          "id": 6,
+          "rank": 1,
+          "top1": "finance-expense-policy::meal-allowance"
+        },
+        {
+          "id": 7,
+          "rank": 1,
+          "top1": "finance-budget-approval::vendor-quotes"
+        },
+        {
+          "id": 8,
+          "rank": 1,
+          "top1": "finance-audit-checklist::record-retention"
+        },
+        {
+          "id": 9,
+          "rank": 1,
+          "top1": "finance-expense-policy::air-travel"
+        },
+        {
+          "id": 10,
+          "rank": 3,
+          "top1": "all-incident-runbook::escalation"
+        },
+        {
+          "id": 11,
+          "rank": 1,
+          "top1": "all-office-holiday-list::office-hours"
+        },
+        {
+          "id": 12,
+          "rank": 1,
+          "top1": "all-code-of-conduct::conflicts-of-interest"
+        },
+        {
+          "id": 13,
+          "rank": 1,
+          "top1": "all-it-security-handbook::passwords-and-access"
+        },
+        {
+          "id": 14,
+          "rank": 1,
+          "top1": "all-office-holiday-list::company-holidays"
+        },
+        {
+          "id": 15,
+          "rank": 1,
+          "top1": "all-employee-handbook::5-3-working-from-another-location"
+        },
+        {
+          "id": 16,
+          "rank": 1,
+          "top1": "all-employee-handbook::5-4-home-office-support"
+        },
+        {
+          "id": 17,
+          "rank": 1,
+          "top1": "all-employee-handbook::6-6-performance-improvement-plans"
+        },
+        {
+          "id": 18,
+          "rank": 1,
+          "top1": "all-employee-handbook::7-4-tuition-support-for-degrees"
+        },
+        {
+          "id": 19,
+          "rank": 2,
+          "top1": "all-employee-handbook::26-2-pay-benefits-and-learning"
+        },
+        {
+          "id": 20,
+          "rank": 1,
+          "top1": "all-employee-handbook::8-5-employee-assistance-programme"
+        },
+        {
+          "id": 21,
+          "rank": 1,
+          "top1": "all-employee-handbook::9-2-laptop-refresh"
+        },
+        {
+          "id": 22,
+          "rank": 1,
+          "top1": "all-employee-handbook::22-2-pune-office"
+        },
+        {
+          "id": 23,
+          "rank": 1,
+          "top1": "all-employee-handbook::11-5-data-classification"
+        },
+        {
+          "id": 24,
+          "rank": 1,
+          "top1": "all-employee-handbook::19-4-on-call-allowance"
+        },
+        {
+          "id": 25,
+          "rank": 1,
+          "top1": "all-employee-handbook::20-3-the-referral-programme"
+        },
+        {
+          "id": 26,
+          "rank": 1,
+          "top1": "all-employee-handbook::21-2-relocation-package"
+        },
+        {
+          "id": 27,
+          "rank": 2,
+          "top1": "all-employee-handbook::8-6-cafeteria-and-refreshments"
+        },
+        {
+          "id": 28,
+          "rank": 1,
+          "top1": "all-employee-handbook::23-5-volunteering"
+        },
+        {
+          "id": 29,
+          "rank": 1,
+          "top1": "all-employee-handbook::24-2-manager-essentials-training"
+        },
+        {
+          "id": 30,
+          "rank": 1,
+          "top1": "all-employee-handbook::18-8-redundancy-and-restructuring"
+        },
+        {
+          "id": 31,
+          "rank": 1,
+          "top1": "all-incident-runbook::post-incident-review"
+        },
+        {
+          "id": 32,
+          "rank": 1,
+          "top1": "all-employee-handbook::3-6-notice-periods"
+        },
+        {
+          "id": 33,
+          "rank": 3,
+          "top1": "all-employee-handbook::26-3-security-and-safety"
+        },
+        {
+          "id": 34,
+          "rank": 2,
+          "top1": "all-employee-handbook::26-4-people-processes"
+        },
+        {
+          "id": 35,
+          "rank": 1,
+          "top1": "all-incident-runbook::escalation"
+        }
+      ]
+    },
+    "BM25 + dense + cross-encoder rerank": {
+      "n": 35,
+      "hit@1": 0.9428571428571428,
+      "hit@5": 1.0,
+      "mrr": 0.9714285714285714,
+      "rows": [
+        {
+          "id": 1,
+          "rank": 1,
+          "top1": "hr-leave-policy::annual-leave"
+        },
+        {
+          "id": 2,
+          "rank": 1,
+          "top1": "hr-leave-policy::annual-leave"
+        },
+        {
+          "id": 3,
+          "rank": 1,
+          "top1": "hr-salary-bands::band-structure"
+        },
+        {
+          "id": 4,
+          "rank": 1,
+          "top1": "hr-disciplinary-process::investigation"
+        },
+        {
+          "id": 5,
+          "rank": 1,
+          "top1": "all-it-security-handbook::devices"
+        },
+        {
+          "id": 6,
+          "rank": 1,
+          "top1": "finance-expense-policy::meal-allowance"
+        },
+        {
+          "id": 7,
+          "rank": 1,
+          "top1": "finance-budget-approval::vendor-quotes"
+        },
+        {
+          "id": 8,
+          "rank": 1,
+          "top1": "finance-audit-checklist::record-retention"
+        },
+        {
+          "id": 9,
+          "rank": 1,
+          "top1": "finance-expense-policy::air-travel"
+        },
+        {
+          "id": 10,
+          "rank": 1,
+          "top1": "all-incident-runbook::response-times"
+        },
+        {
+          "id": 11,
+          "rank": 1,
+          "top1": "all-office-holiday-list::office-hours"
+        },
+        {
+          "id": 12,
+          "rank": 1,
+          "top1": "all-code-of-conduct::conflicts-of-interest"
+        },
+        {
+          "id": 13,
+          "rank": 1,
+          "top1": "all-it-security-handbook::passwords-and-access"
+        },
+        {
+          "id": 14,
+          "rank": 1,
+          "top1": "all-office-holiday-list::company-holidays"
+        },
+        {
+          "id": 15,
+          "rank": 1,
+          "top1": "all-employee-handbook::5-3-working-from-another-location"
+        },
+        {
+          "id": 16,
+          "rank": 1,
+          "top1": "all-employee-handbook::5-4-home-office-support"
+        },
+        {
+          "id": 17,
+          "rank": 1,
+          "top1": "all-employee-handbook::6-6-performance-improvement-plans"
+        },
+        {
+          "id": 18,
+          "rank": 1,
+          "top1": "all-employee-handbook::7-4-tuition-support-for-degrees"
+        },
+        {
+          "id": 19,
+          "rank": 1,
+          "top1": "all-employee-handbook::8-3-retirement-savings"
+        },
+        {
+          "id": 20,
+          "rank": 1,
+          "top1": "all-employee-handbook::8-5-employee-assistance-programme"
+        },
+        {
+          "id": 21,
+          "rank": 1,
+          "top1": "all-employee-handbook::9-2-laptop-refresh"
+        },
+        {
+          "id": 22,
+          "rank": 1,
+          "top1": "all-employee-handbook::22-2-pune-office"
+        },
+        {
+          "id": 23,
+          "rank": 1,
+          "top1": "all-employee-handbook::11-5-data-classification"
+        },
+        {
+          "id": 24,
+          "rank": 1,
+          "top1": "all-employee-handbook::19-4-on-call-allowance"
+        },
+        {
+          "id": 25,
+          "rank": 1,
+          "top1": "all-employee-handbook::20-3-the-referral-programme"
+        },
+        {
+          "id": 26,
+          "rank": 1,
+          "top1": "all-employee-handbook::21-2-relocation-package"
+        },
+        {
+          "id": 27,
+          "rank": 2,
+          "top1": "all-employee-handbook::8-6-cafeteria-and-refreshments"
+        },
+        {
+          "id": 28,
+          "rank": 1,
+          "top1": "all-employee-handbook::23-5-volunteering"
+        },
+        {
+          "id": 29,
+          "rank": 1,
+          "top1": "all-employee-handbook::24-2-manager-essentials-training"
+        },
+        {
+          "id": 30,
+          "rank": 1,
+          "top1": "all-employee-handbook::18-8-redundancy-and-restructuring"
+        },
+        {
+          "id": 31,
+          "rank": 1,
+          "top1": "all-incident-runbook::post-incident-review"
+        },
+        {
+          "id": 32,
+          "rank": 1,
+          "top1": "all-employee-handbook::3-6-notice-periods"
+        },
+        {
+          "id": 33,
+          "rank": 2,
+          "top1": "all-employee-handbook::9-3-looking-after-equipment"
+        },
+        {
+          "id": 34,
+          "rank": 1,
+          "top1": "all-employee-handbook::3-5-probation"
+        },
+        {
+          "id": 35,
+          "rank": 1,
+          "top1": "all-incident-runbook::escalation"
+        }
+      ]
+    }
+  },
+  "chunking_experiment": {
+    "chapter": {
+      "chunks": 27,
+      "avg_words": 456.3703703703704,
+      "chapter@5": 0.9523809523809523,
+      "sub@1": 0.14285714285714285,
+      "sub@5": 0.14285714285714285
+    },
+    "subsection": {
+      "chunks": 196,
+      "avg_words": 58.96938775510204,
+      "chapter@5": 1.0,
+      "sub@1": 0.9047619047619048,
+      "sub@5": 1.0
+    }
+  }
+}

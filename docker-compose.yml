@@ -1,0 +1,18 @@
+services:
+  assistant:
+    build: .
+    image: secure-knowledge-assistant:latest
+    ports:
+      - "${SKA_PORT:-8000}:8000"   # set SKA_PORT if 8000 is taken
+    environment:
+      # Optional LLM keys (set them in .env). With none, the assistant runs in offline extractive mode.
+      ANTHROPIC_API_KEY: ${ANTHROPIC_API_KEY:-}
+      GEMINI_API_KEY: ${GEMINI_API_KEY:-}
+      SKA_LLM_MODE: ${SKA_LLM_MODE:-auto}          # auto | claude | gemini | extractive
+      SKA_ANTHROPIC_MODEL: ${SKA_ANTHROPIC_MODEL:-claude-opus-5-5}
+      SKA_GEMINI_MODEL: ${SKA_GEMINI_MODEL:-gemini-3.8-flash}
+      SKA_GEMINI_FALLBACK_MODELS: ${SKA_GEMINI_FALLBACK_MODELS:-gemini-3.7-flash,gemini-3.6-flash,gemini-3.5-flash}
+    volumes:
+      - ./logs:/app/logs            # audit log persists on the host
+      - ./config:/app/config:ro     # API key hashes (manage with scripts/manage_keys.py)
+    restart: unless-stopped

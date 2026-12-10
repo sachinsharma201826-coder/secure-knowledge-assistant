@@ -1,0 +1,12 @@
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.cache/
+models/
+logs/*
+!logs/.gitkeep
+.env
+reports/eval_audit.log
+.DS_Store
+reports/.answer_cache_*.json
